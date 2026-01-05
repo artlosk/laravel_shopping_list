@@ -68,9 +68,6 @@
                         $.ajax({
                             url: '{{ url('admin/users') }}/' + userId + '/roles-permissions',
                             type: 'GET',
-                            headers: {
-                                'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
-                            },
                             success: function (data) {
                                 $('#roles').val(data.roles).trigger('change');
                                 $('#permissions').val(data.permissions).trigger('change');

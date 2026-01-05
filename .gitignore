@@ -28,3 +28,6 @@ yarn-error.log
 *cookies.txt
 admin_cookies.txt
 cookies.txt
+
+._*
+.DS_Store
