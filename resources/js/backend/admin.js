@@ -1,10 +1,19 @@
 import '../../js/bootstrap';
-import 'bootstrap';
 import 'admin-lte';
+import toastr from 'toastr';
+import 'toastr/build/toastr.css';
 
 import './darkMode';
 import {initDateInputs} from './dateInput';
 import './users';
+
+window.toastr = toastr;
+toastr.options = {
+    closeButton: true,
+    progressBar: true,
+    positionClass: 'toast-top-right',
+    timeOut: '5000'
+};
 
 initDateInputs();
 
